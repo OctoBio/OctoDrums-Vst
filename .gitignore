@@ -1,0 +1,9 @@
+build/
+.vs/
+.vscode/
+*.user
+.DS_Store
+
+# Drumkit samples are under Clark Audio's license — don't redistribute.
+kits/
+*.zip
